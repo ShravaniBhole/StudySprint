@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planner | StudySprint</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar">
+            <a class="logo" href="index.html">StudySprint</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a class="active" href="planner.html">Planner</a></li>
+                <li><a href="progress.html">Progress</a></li>
+                <li><a href="notes.html">Notes</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-shell">
+        <section class="page-heading">
+            <p class="eyebrow">Planner</p>
+            <h1>Build today's study list</h1>
+            <p>Add your tasks, then mark each one completed as you finish.</p>
+        </section>
+
+        <section class="card planner-card">
+            <form class="task-form" id="taskForm">
+                <input type="text" id="taskInput" placeholder="Example: Revise chemistry chapter 3" autocomplete="off">
+                <button type="submit">Add Task</button>
+            </form>
+            <ul class="task-list" id="taskList"></ul>
+        </section>
+    </main>
+</body>
+</html>
